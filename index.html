@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Barbería GENESIS</title>
+  <link rel="icon" href="imagenes/favicon.ico" />
+  <style>
+    :root{--header-height:70px;}
+    html{scroll-behavior:smooth;}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#fff;color:#222;padding-top:var(--header-height);}
+    header{position:fixed;top:0;left:0;right:0;height:var(--header-height);background:#111;color:#fff;display:flex;align-items:center;padding:0 24px;z-index:1000;}
+    header img{height:48px;width:48px;border-radius:6px;object-fit:cover;margin-right:14px;}
+    header h1{font-size:1.15rem;margin:0;}
+    nav{margin-left:auto;}
+    nav a{color:#fff;text-decoration:none;margin:0 18px;font-weight:700;}
+    nav a:hover{opacity:0.85;}
+    .hero{height:85vh;background:url('imagenes/banner.jpg') center/cover no-repeat;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;color:#fff;text-shadow:0 2px 6px rgba(0,0,0,0.6);}
+    .hero h2{font-size:3rem;margin:0 0 18px;}
+    .btn-reserve{background:#fff;color:#111;padding:14px 26px;border-radius:12px;text-decoration:none;font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,0.15);}
+    section{padding:72px 20px 40px;max-width:1000px;margin:0 auto;scroll-margin-top:calc(var(--header-height) + 12px);}
+    h3{font-size:1.5rem;margin-bottom:12px;}
+    .services-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;}
+    .service{border:1px solid #e6e6e6;padding:14px;border-radius:8px;background:#fff;}
+    .price{font-weight:700;margin-top:8px;color:#111;}
+    .reviews .review{border-left:4px solid #111;padding:12px;margin-bottom:12px;background:#fafafa;border-radius:6px;}
+    footer{background:#111;color:#fff;text-align:center;padding:20px;margin-top:30px;}
+    @media (max-width:600px){.hero h2{font-size:2rem} nav a{margin:0 10px;font-size:0.95rem}}
+  </style>
+</head>
+<body>
+  <header>
+    <img src="imagenes/logo.png" alt="Logo Barbería GENESIS">
+    <h1>Barbería GENESIS</h1>
+    <nav aria-label="Menú principal">
+      <a href="#sobre">Sobre</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#resenas">Reseñas</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Banner principal">
+      <h2>Barbería GENESIS</h2>
+      <a class="btn-reserve" href="https://wa.me/527713868792?text=Hola%2C%20quiero%20agendar%20una%20cita%20en%20Barber%C3%ADa%20GENESIS" target="_blank" rel="noopener">Reservar ahora</a>
+    </section>
+
+    <section id="sobre" aria-labelledby="sobre-title">
+      <h3 id="sobre-title">Sobre Barbería GENESIS</h3>
+      <p>En Barbería GENESIS ofrecemos cortes modernos y atención profesional en un ambiente cómodo y limpio. Nuestro equipo está formado por barberos certificados con años de experiencia, especializados en cortes clásicos y estilos contemporáneos. Nos preocupamos por los detalles: desde el servicio hasta la higiene y asesoría personalizada.</p>
+      <p>Nuestro objetivo es que salgas satisfecho y con el estilo que buscas. Trabajamos con productos de primera y ofrecemos servicios tanto para adultos como para niños.</p>
+    </section>
+
+    <section id="servicios" aria-labelledby="servicios-title">
+      <h3 id="servicios-title">Servicios</h3>
+      <div class="services-list">
+        <div class="service">
+          <strong>Corte y Barba</strong>
+          <div class="price">$250</div>
+        </div>
+        <div class="service">
+          <strong>Corte y Cejas</strong>
+          <div class="price">$210</div>
+        </div>
+        <div class="service">
+          <strong>Corte y Mascarilla</strong>
+          <div class="price">$220</div>
+        </div>
+        <div class="service">
+          <strong>VIP (todo incluido)</strong>
+          <div class="price">$350</div>
+        </div>
+        <div class="service">
+          <strong>Premier (paquete completo)</strong>
+          <div class="price">$400</div>
+        </div>
+        <div class="service">
+          <strong>Pigmentación de barba</strong>
+          <div class="price">$90</div>
+        </div>
+        <div class="service">
+          <strong>Arreglo de barba</strong>
+          <div class="price">$130</div>
+        </div>
+        <div class="service">
+          <strong>Corte de niño</strong>
+          <div class="price">$150</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="resenas" aria-labelledby="resenas-title" class="reviews">
+      <h3 id="resenas-title">Reseñas</h3>
+      <div class="review">
+        <strong>Javier M.</strong>
+        <p>Excelente servicio y muy buen trato. Me hicieron el corte exactamente como lo pedí. 5/5.</p>
+      </div>
+      <div class="review">
+        <strong>María G.</strong>
+        <p>Ambiente muy agradable y limpio. Llegué sin cita y me atendieron rápido. Recomendado.</p>
+      </div>
+      <div class="review">
+        <strong>Carlos P.</strong>
+        <p>Profesionales y puntuales. El arreglo de barba quedó perfecto.</p>
+      </div>
+    </section>
+
+    <section id="contacto" aria-labelledby="contacto-title">
+      <h3 id="contacto-title">Contacto</h3>
+      <p>📍 Doctor Gonzalo Caztañeda número 205, Colonia Doctores</p>
+      <p>Para reservar, usa el botón de arriba o haz clic aquí:</p>
+      <p><a class="btn-reserve" href="https://wa.me/527713868792?text=Hola%2C%20quiero%20agendar%20una%20cita%20en%20Barber%C3%ADa%20GENESIS" target="_blank" rel="noopener">Reservar por WhatsApp</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Barbería GENESIS — Barbería local en Pachuca</p>
+  </footer>
+</body>
+</html>
